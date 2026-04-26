@@ -1,0 +1,58 @@
+<html>
+    <head>
+        <title>Animations</title>
+        <style>
+            div{
+              height: 200px;
+              width: 300px;
+              /*
+              background-image: url("./image/images.jpg");
+              background-repeat: no-repeat;
+              background-size: 100% 100%;
+              transition: 6s;
+              */
+              border-radius: 30px;
+              animation-name: demo;
+              animation-duration: 5s;
+              animation-iteration-count: infinite
+            }
+            /*
+            div:hover{
+                scale:2px;
+                rotate: 40deg;
+                width: 600px;
+                height: 600px;}
+            */
+            @keyframes demo{
+                1%{
+                    background-image: url("./image/images.jpg");
+                    rotate: 30deg;
+                    margin-top: 0px;
+                    margin-left: 200px
+                }
+                25%{
+                    background-image: url("./image/laptop.jpg");
+                    rotate: 60deg;
+                }
+                50%{
+                    background-image: url("./image/download.jpg");
+                    rotate:90deg
+                }
+                75%{
+                    background-image: url("./image/images.jpg");
+                    rotate: 30deg;
+                }
+                100%{
+                    background-image: url("./image/download.jpg");
+                    rotate: 60deg;
+                }
+            }
+
+        </style>
+    </head>
+    <body>
+        <div>
+
+        </div>
+    </body>
+</html>
